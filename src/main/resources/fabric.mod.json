@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "id": "wynnmountbars",
+  "version": "${version}",
+  "name": "Wynn Mount Training Bars",
+  "description": "Client-side Wynncraft quality-of-life mod: live HUD progress bars for unfilled mount stats, training completion sound, Mount Feeder timers, Feeding & Breeding calculator, and a live Feeding TODO overlay.",
+  "authors": [
+    "BAHE4KA1"
+  ],
+  "contact": {
+    "homepage": "https://github.com/BAHE4KA-work/WynnMount-bars",
+    "sources": "https://github.com/BAHE4KA-work/WynnMount-bars",
+    "issues": "https://github.com/BAHE4KA-work/WynnMount-bars/issues"
+  },
+  "license": "MIT",
+  "icon": "assets/wynnmountbars/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.wynnmountbars.WynnMountBarsClient"
+    ]
+  },
+  "mixins": [
+    "wynnmountbars.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~26.4",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}

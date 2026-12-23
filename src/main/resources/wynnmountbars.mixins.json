@@ -1,0 +1,13 @@
+{
+  "required": true,
+  "package": "com.wynnmountbars.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "client": [
+    "AbstractContainerScreenAccessor",
+    "ClientPacketListenerMixin",
+    "LocalPlayerMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
